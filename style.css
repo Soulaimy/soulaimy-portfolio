@@ -970,7 +970,7 @@ CV PAGE=========================*/
 }
 
 .passion-card {
-    background: var(--card-bg, #fff);
+    background: var(--card-bg, #041846);
     border-radius: 15px;
     overflow: hidden;
     border: 1px solid rgba(120, 120, 120, 0.15);
@@ -984,13 +984,13 @@ CV PAGE=========================*/
 }
 
 .passion-image {
-    width: 100%;
+    width: 60%;
     height: 220px;
     overflow: hidden;
 }
 
 .passion-image img {
-    width: 100%;
+    width: 60%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s ease;
@@ -1031,35 +1031,6 @@ CV PAGE=========================*/
     padding: 30px 15px;
     margin-top: 30px;
     opacity: 0.75;
-}
-
-
-/* ==========================
-   RESPONSIVE
-========================== */
-
-@media (max-width: 900px) {
-
-    .passions-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-}
-
-@media (max-width: 600px) {
-
-    .passions-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .passion-image {
-        height: 200px;
-    }
-
-    .passion-content {
-        padding: 18px;
-    }
-
 }
 
 
