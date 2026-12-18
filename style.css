@@ -932,6 +932,137 @@ CV PAGE=========================*/
     justify-content: center;
 }
 
+
+/* ==========================
+   EXPERIENCES ET FORMATIONS
+========================== */
+
+.experience-type {
+    color: var(--primary-color, #2563eb);
+    font-size: 13px;
+    font-weight: 600;
+    margin: 8px 0 15px;
+}
+
+.timeline-card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.timeline-card li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+
+/* ==========================
+   PASSIONS
+========================== */
+
+.passions-section {
+    margin-top: 40px;
+}
+
+.passions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.passion-card {
+    background: var(--card-bg, #fff);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid rgba(120, 120, 120, 0.15);
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.passion-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+.passion-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.passion-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.passion-card:hover .passion-image img {
+    transform: scale(1.06);
+}
+
+.passion-content {
+    padding: 22px;
+}
+
+.passion-category {
+    display: inline-block;
+    color: var(--primary-color, #2563eb);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.passion-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.passion-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    color: var(--text-color, #555);
+}
+
+.cv-footer {
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 30px;
+    opacity: 0.75;
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 900px) {
+
+    .passions-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .passions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .passion-image {
+        height: 200px;
+    }
+
+    .passion-content {
+        padding: 18px;
+    }
+
+}
+
+
 /* =========================
    RESPONSIVE
 ========================= */
